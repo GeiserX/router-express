@@ -6,6 +6,7 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/github/license/GeiserX/router-express" alt="License" /></a>
+  <a href="https://owndata.club/projects/isp-software/"><img src="https://owndata.club/assets/badge/member.svg" alt="Member of OwnDataClub" /></a>
 </p>
 
 <p align="center">Auto-configuration of an ISP's client routers (Ethernet, ADSL, voice) over DHCP option 66 and TR-069</p>
